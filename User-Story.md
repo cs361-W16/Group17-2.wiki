@@ -10,4 +10,5 @@ As a User, I want to be able to choose which deck to play with, so that I feel t
 * The game logic (such as remove and move) should work for both decks.
 
 ## Confirmation:
-This is to be filled in by your group.
+* When the game begins, the user will be prompted with the option to choose either the US or Spanish deck. 
+* The play of the game will then implement the deck chosen by the user.
